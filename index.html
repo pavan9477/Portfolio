@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavan Vishvas Pawar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+
+  <header class="nav">
+    <div class="brand">
+      <img src="pavan.jpg" alt="Pavan Pawar" class="nav-avatar">
+      <div>
+        <h1 class="brand-name">Pavan Vishvas Pawar</h1>
+        <p class="brand-role">Java & Frontend Developer</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="icon-btn"><i class="fa-solid fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1 class="hero-title">Hi, I'm <span class="accent">Pavan</span></h1>
+        <p id="typing" class="typing"></p>
+        <p class="hero-desc">Motivated Java & Frontend Developer passionate about creating responsive, animated, and modern web experiences. Proficient in Java, HTML, CSS, and JavaScript, with hands-on experience in PHP and MySQL.</p>
+        <div class="hero-actions">
+          <a href="Pavan_Pawar_Resume (4).pdf" download class="btn primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+          <a href="#contact" class="btn outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-portrait">
+          <div class="portrait-ring"></div>
+          <img src="pavan.jpg" alt="Pavan Pawar" class="portrait">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section card fade-up">
+      <h2>Career Objective</h2>
+      <p>Motivated and enthusiastic Java & Frontend Developer with strong knowledge of Core Java and hands-on skills in HTML, CSS, and JavaScript. Experienced in developing responsive websites and academic projects with PHP & MySQL. Quick learner with a passion for upgrading skills in Spring Boot, React.js, and Full-Stack Development. Seeking a fresher opportunity to contribute and grow as a software developer.</p>
+    </section>
+
+    <section id="skills" class="section grid-2">
+      <div class="card fade-up">
+        <h2>Technical Skills</h2>
+        <ul class="skill-list">
+          <li><strong>Languages:</strong> Core Java, SQL</li>
+          <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript, Bootstrap</li>
+          <li><strong>Backend:</strong> Core Java, PHP</li>
+          <li><strong>Database:</strong> MySQL</li>
+          <li><strong>Tools:</strong> VS Code, XAMPP, GitHub</li>
+        </ul>
+      </div>
+      <div class="card fade-up">
+        <h2>Soft Skills</h2>
+        <ul class="skill-list">
+          <li>Teamwork</li>
+          <li>Problem-solving</li>
+          <li>Time management</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section card fade-up">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Milk Dairy Management System</h3>
+        <p class="meta">PHP, MySQL, HTML, CSS, JavaScript</p>
+        <ul>
+          <li>Developed modules for dairy automation: customer records, billing, and reporting.</li>
+          <li>Reduced manual errors by digitalizing reports and invoice generation.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Rapid Cab Booking System (PWA)</h3>
+        <p class="meta">HTML, PHP, MySQL, Bootstrap</p>
+        <ul>
+          <li>Designed Admin, Driver, and Customer modules for a booking system.</li>
+          <li>Integrated responsive design for mobile and desktop usage.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="section card fade-up">
+      <h2>Education</h2>
+      <ul class="edu-small">
+        <li><strong>MCA (Pursuing)</strong> — Bharati Vidyapeeth, IMRDA Sangli | CGPA: 8.0 (1st & 2nd Year)</li>
+        <li><strong>BCA (2023)</strong> — Dr. G.D. Bapu Lad Mahavidyalaya, Kundal | CGPA: 8.22</li>
+        <li><strong>HSC (2020)</strong> — Pratinidhi Highschool, Kundal | 54%</li>
+        <li><strong>SSC (2018)</strong> — Dr. Patangrao Kadam Madhyamik Vidyalaya, Kundal | 66%</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section card fade-up">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:PavanPawar5857@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+        <a class="contact-card" href="tel:+918010971022"><i class="fa-solid fa-phone"></i> Call</a>
+        <a class="contact-card" href="https://github.com/pavanpawar" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a class="contact-card" href="https://linkedin.com/in/pavanpawar" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </div>
+      <p class="footer-text">Address: Shevane, Pune, Maharashtra – 411023</p>
+      <p class="footer-text">Permanent Address: A/P Kundal, Tal – Palus, Dist – Sangli, Maharashtra – 416309</p>
+      <p class="footer-text">Languages: English, Marathi, Hindi | Nationality: Indian | Marital Status: Single</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Pavan Vishvas Pawar | Designed with ❤️ and Code</p>
+    </footer>
+  </main>
+</body>
+</html>
